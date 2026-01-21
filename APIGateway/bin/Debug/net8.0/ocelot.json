@@ -1,0 +1,52 @@
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/api/empleados",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5081
+        }
+      ],
+      "UpstreamPathTemplate": "/api/empleados",
+      "UpstreamHttpMethod": ["GET", "POST"],
+      "AddHeadersToRequest": {
+        "X-Gateway-ApiKey": "Gateway-SecretKey-2026-LaboratorioAvanzadas"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/empleados/{id}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5081
+        }
+      ],
+      "UpstreamPathTemplate": "/api/empleados/{id}",
+      "UpstreamHttpMethod": ["GET"],
+      "AddHeadersToRequest": {
+        "X-Gateway-ApiKey": "Gateway-SecretKey-2026-LaboratorioAvanzadas"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/empleados/cedula/{cedula}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5081
+        }
+      ],
+      "UpstreamPathTemplate": "/api/empleados/cedula/{cedula}",
+      "UpstreamHttpMethod": ["GET"],
+      "AddHeadersToRequest": {
+        "X-Gateway-ApiKey": "Gateway-SecretKey-2026-LaboratorioAvanzadas"
+      }
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:5295"
+  }
+}

@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run ApiEmpleado",
+			"type": "shell",
+			"command": "dotnet run --project ApiEmpleado/ApiEmpleado.csproj",
+			"isBackground": true,
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run APIGateway",
+			"type": "shell",
+			"command": "dotnet run --project APIGateway/APIGateway.csproj",
+			"isBackground": true,
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		}
+	]
+}
